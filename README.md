@@ -98,7 +98,6 @@
 | `categories` | Категории задач |
 | `challenges` | Задачи по программированию |
 | `submissions` | Попытки решения задач |
-| `user_languages` | Выбранные пользователями языки |
 | `activity_logs` | Журнал активности |
 | `subscription_logs` | История подписок |
 
